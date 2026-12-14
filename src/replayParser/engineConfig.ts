@@ -14,8 +14,8 @@ export const engineConfig = (
   opponents: number[]
 ): EngineInitializeParams => ({
   board: {
-    width: replayOptions.boardheight ?? 10,
-    height: replayOptions.boardwidth ?? 20,
+    width: replayOptions.boardwidth ?? 10,
+    height: replayOptions.boardheight ?? 20,
     buffer: 20 // there's always a buffer of 20, don't pull from options
   },
   kickTable: replayOptions.kickset ?? "SRS+",
